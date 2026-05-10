@@ -112,7 +112,7 @@ Semantic search retrieves documents based on meaning rather than exact word over
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/mcp-rag.git
+git clone https://github.com/tashir0605/mcp-rag.git
 cd mcp-rag
 ```
 
@@ -290,23 +290,7 @@ BRIGHT_DATA_PASSWORD=your_password
 
 ---
 
-## 📊 ML FAQ Knowledge Base
 
-The built-in FAQ covers 20 essential ML best practices:
-
-| Topic | Questions Covered |
-|---|---|
-| Problem Setup | First steps, metrics selection |
-| Data Preprocessing | Cleaning, normalization, missing values |
-| Feature Engineering | Selection, importance, redundancy |
-| Model Training | Train/val/test splits, cross-validation |
-| Regularization | Overfitting, underfitting, dropout |
-| Hyperparameters | Grid search, Bayesian optimization |
-| Advanced Methods | Ensembles, deep learning, data leakage |
-| Evaluation | Classification metrics, regression metrics |
-| Deployment Concerns | Interpretability, compliance |
-
----
 
 ## 🚀 Future Improvements
 
@@ -319,44 +303,6 @@ The built-in FAQ covers 20 essential ML best practices:
 - [ ] **UI dashboard** — Admin panel for managing collections, monitoring queries, viewing analytics
 - [ ] **Reranking** — Add a cross-encoder reranker after initial retrieval for higher precision
 - [ ] **Multi-collection routing** — Automatically select the right Qdrant collection based on query intent
-
----
-
-## 🎯 Potential Use Cases
-
-- **AI coding assistants** — Retrieve ML documentation on demand during code generation
-- **Slack/Teams bots** — Answer ML questions for data science teams in real-time
-- **Educational platforms** — Serve FAQ answers to students learning ML concepts
-- **Research tools** — Combine local knowledge + live web search for literature review
-- **Enterprise chatbots** — Plug custom domain FAQs into any MCP-compatible LLM agent
-
----
-
-## 📚 Learning Outcomes
-
-Building this project gives you hands-on experience with:
-
-- Designing and exposing **MCP tools** with FastMCP
-- Building end-to-end **RAG pipelines** from embedding to retrieval
-- Working with **Qdrant** for production vector storage (collections, indexing, quantization)
-- Using **HuggingFace embedding models** via LlamaIndex wrappers
-- Integrating **third-party proxy APIs** (Bright Data) for real-time web data
-- Structuring **modular Python** AI systems (data, retrieval, server layers separated cleanly)
-
----
-
-## 💡 Why This Project Matters
-
-Most RAG tutorials stop at a Jupyter notebook. This project goes further:
-
-- It wraps RAG inside an **MCP server**, making it compatible with any modern LLM toolchain
-- It handles **two retrieval modes** — offline semantic search and live web search — with intelligent routing
-- It demonstrates **production patterns**: batched ingestion, environment-based config, proper error handling, and typed interfaces
-- It's a **complete, deployable system** — not just a proof-of-concept
-
-This architecture is directly applicable to building real AI agents, enterprise knowledge systems, and LLM-powered developer tools.
-
----
 
 ## 🐛 Troubleshooting
 
@@ -430,10 +376,10 @@ This project is licensed under the **MIT License**. See [LICENSE](LICENSE) for d
 
 ## 📬 Contact
 
-Built with ❤️ by **Tashir Ahmad**
+Built by **Tashir Ahmad**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-tashir--portfolio.vercel.app-0EA5E9?style=flat-square)](https://tashir-portfolio.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-@tashir--ahmad-181717?style=flat-square&logo=github)](https://github.com/your-username)
+[![GitHub](https://img.shields.io/badge/GitHub-@tashir--ahmad-181717?style=flat-square&logo=github)](https://github.com/tashir0605)
 
 ---
 
